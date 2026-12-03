@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.1.0
+
+- Bump stylelint-order to 9 (ordering more shorthand properties before their longhands, e.g. `gap` before `column-gap`)
+
 ## 3.0.0
 
 - Remove Node.js 20 support
